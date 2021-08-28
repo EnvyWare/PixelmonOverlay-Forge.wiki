@@ -1,1 +1,1 @@
-//TODO
+There are currently no commands or permissions
