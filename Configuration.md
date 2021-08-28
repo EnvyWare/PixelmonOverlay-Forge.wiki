@@ -71,4 +71,4 @@ The pokemon specification
 
 ``sprite``
 
-If the pixelmon should be a sprite
+If the pixelmon should be a sprite or the 3D image.
