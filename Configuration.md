@@ -2,7 +2,9 @@ To disable the auto-broadcasts set `auto-broadcasts-enabled` to false.
 
 `auto-broadcast-delay-seconds` Sets the number of seconds between each broadcast.
 
-To add broadcasts add a new section to the `broadcasts`.
+To add broadcasts add a new section to the `options`.
+
+To make them auto-broadcast add the ids of the `options` to the `broadcasts` list.
 
 ## Examples
 To add a plain text broadcast follow the format below:
