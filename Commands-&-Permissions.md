@@ -1,4 +1,4 @@
-/overlay reload - `pixelmon.overlay.command.reload`
+/overlay reload - `pixelmon.overlays.command.reload`
 
 /overlay toggle - `pixelmon.overlay.command.toggle`
 
