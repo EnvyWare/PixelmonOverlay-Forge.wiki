@@ -1,6 +1,6 @@
 /overlay reload - `pixelmon.overlays.command.reload`
 
-/overlay toggle - `pixelmon.overlay.command.toggle`
+/overlay toggle - `pixelmon.overlays.command.toggle`
 
 /overlay bc <id> [targets] - `pixelmon.overlay.command.broadcast`
 
